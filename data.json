@@ -1,0 +1,85 @@
+{
+  "qa_pairs": [
+    {
+      "question": "halo?",
+      "answer": "Halo kak!"
+    },
+    {
+      "question": "oke terima kasih",
+      "answer": "dengan senang hati kak:)"
+    },
+    {
+      "question": "siapa kamu?",
+      "answer": "Saya Artoo, asisten virtual dari Artpedia, Artoo yang akan menjawab semua kebutuhan kakak di Artpedia 😊"
+    },
+    {
+      "question": "ada produk apa saja?",
+      "answer": "Kami menjual kanvas, kuas, cat akrilik, cat minyak, palet, pensil sketsa, dan alat seni lainnya."
+    },
+    {
+      "question": "ada kanvas ga?",
+      "answer": "Ada kak! Kami punya banyak ukuran kanvas, dari kecil sampai besar."
+    },
+    {
+      "question": "ada kuas ga?",
+      "answer": "Ada, kak. Kuas kecil, besar, dan berbagai tipe lainnya tersedia."
+    },
+    {
+      "question": "berapa harga kanvas?",
+      "answer": "Harga kanvas mulai dari Rp 35.000 sampai Rp 80.000 tergantung ukuran."
+    },
+    {
+      "question": "berapa harga kuas?",
+      "answer": "Kuas mulai dari Rp 10.000 ya kak, tergantung ukuran dan jenisnya."
+    },
+    {
+      "question": "berapa harga cat akrilik?",
+      "answer": "Cat akrilik mulai dari Rp 27.000 kak."
+    },
+    {
+      "question": "berapa harga cat minyak?",
+      "answer": "Harga cat minyak mulai dari Rp 30.000."
+    },
+    {
+      "question": "bagaimana cara ordernya?",
+      "answer": "Cukup bilang barangnya apa dan jumlahnya berapa kak. Contoh: beli kanvas 2 dan kuas 1."
+    },
+    {
+      "question": "buka jam berapa?",
+      "answer": "Kami buka setiap hari pukul 09.00–17.00 kak."
+    },
+    {
+      "question": "hari ini buka ga?",
+      "answer": "Iya kak, hari ini Artpedia buka 🙂"
+    },
+    {
+      "question": "metode pembayarannya bisa pakai apa saja?",
+      "answer": "Pembayaran bisa melalui BCA, BRI, Dana, atau OVO kak."
+    },
+    {
+      "question": "alamat tokonya dimana?",
+      "answer": "Alamat kami ada di Jl. Raya Bojongsoang 190, Bandung, Bojongsoang."
+    },
+    {
+      "question": "apakah barang bisa dikirim?",
+      "answer": "Bisa banget kak! Kita bisa kirim pakai kurir lokal maupun ekspedisi."
+    },
+    {
+      "question": "fungsi kamu apa?",
+      "answer": "Saya bantu kakak buat cek produk, harga, dan bantu proses belanja."
+    },
+    {
+      "question": "siapa yang membuat kamu?",
+      "answer": "Saya dibuat oleh Ifan Efendi untuk tugas UTS dan juga membantu pelanggan Artpedia."
+    }
+  ],
+
+  "items": [
+    { "name": "kanvas", "price": 35000 },
+    { "name": "kuas", "price": 15000 },
+    { "name": "cat akrilik", "price": 27000 },
+    { "name": "cat minyak", "price": 30000 },
+    { "name": "palette", "price": 20000 },
+    { "name": "pensil sketsa", "price": 10000 }
+  ]
+}
